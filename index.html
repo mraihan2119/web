@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Profesional muhammad raihanardiansyah - Full Stack Developer & Tech Specialist. Menampilkan datadiri, pendidikan, keahlian, dan pengalaman kerja.">
+  <title>muhammad raihan ardiansyah | Tech Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons for premium tech look -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Glowing Mouse Follower Background -->
+  <div id="glow-cursor"></div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <a href="#" class="nav-logo">
+      <span>&lt;</span>raihan<span>.Dev/&gt;</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" id="nav-btn">
+      <i data-lucide="menu"></i>
+    </button>
+    <nav id="nav-menu">
+      <a href="#hero" class="active">Home</a>
+      <a href="#about">Tentang</a>
+      <a href="#skills">Keahlian</a>
+      <a href="#experience">Pengalaman</a>
+      <a href="#education">Pendidikan</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <div class="hero-subtitle">
+          <span></span>Systems Engineer & Architect
+        </div>
+        <h1 class="hero-title">
+          Halo, Saya <br><span>muhammad raihan ardiansyah</span>
+        </h1>
+        <div class="hero-typing">
+          <span>Saya seorang </span>
+          <span id="typewriter"></span>
+          <span class="typewriter-cursor"></span>
+        </div>
+        <p class="hero-desc">
+          Berdedikasi membangun aplikasi web modern berskala besar dengan fokus utama pada performa, skalabilitas kode, keindahan antarmuka pengguna, serta integrasi teknologi masa depan.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            Hubungi Saya <i data-lucide="send"></i>
+          </a>
+          <a href="#experience" class="btn btn-secondary">
+            Lihat Portofolio <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="tech-orbits">
+          <div class="orbit orbit-1">
+            <div class="orbit-node orbit-node-1"></div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="orbit-node orbit-node-2"></div>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <!-- The generated premium avatar copied inside workspace -->
+          <img src="avatar.png" alt="muhammad raihan ardiansyah Avatar">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="glass-card about-grid">
+        <div class="about-info">
+          <h3>Membangun Solusi dengan <span>Kode & Kreativitas</span></h3>
+          <p class="about-desc">
+            Saya adalah seorang Full Stack Web Developer yang berbasis di Indonesia dengan minat mendalam pada pengembangan sistem komputasi berkinerja tinggi, arsitektur cloud, dan pengalaman interaksi pengguna yang modern. Selama bertahun-tahun, saya telah membantu bisnis dan startup skala global mewujudkan visi teknologi mereka menjadi kenyataan digital yang kokoh dan efisien.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label">Nama Lengkap</span>
+              <span class="detail-val">muhammad raihan ardiansyah, S.Kom.</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Email</span>
+              <span class="detail-val">muhammadraihan@example.com</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Lokasi</span>
+              <span class="detail-val">pekalongan, Indonesia</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Status Pekerjaan</span>
+              <span class="detail-val">Tersedia untuk Kontrak / Full-time</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-num">5+</div>
+            <div class="stat-lbl">Tahun Pengalaman</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">40+</div>
+            <div class="stat-lbl">Proyek Selesai</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">99%</div>
+            <div class="stat-lbl">Kepuasan Klien</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+      <h2 class="section-title">Keahlian Tech</h2>
+      <div class="skills-container">
+        <!-- Frontend Development -->
+        <div class="glass-card skills-category">
+          <h3><i data-lucide="layout"></i> Frontend Dev</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">HTML5 / CSS3 / ES6+</span>
+                <span class="skill-percentage" data-val="95%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">React.js & Next.js</span>
+                <span class="skill-percentage" data-val="90%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">TailwindCSS / SASS</span>
+                <span class="skill-percentage" data-val="88%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="88%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skills-tags">
+            <span class="skill-tag">Vue.js</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">Redux</span>
+          </div>
+        </div>
+
+        <!-- Backend Development -->
+        <div class="glass-card skills-category">
+          <h3><i data-lucide="database"></i> Backend Dev</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Node.js (Express/NestJS)</span>
+                <span class="skill-percentage" data-val="92%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="92%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">PHP (Laravel)</span>
+                <span class="skill-percentage" data-val="85%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">SQL (MySQL/PostgreSQL)</span>
+                <span class="skill-percentage" data-val="88%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="88%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skills-tags">
+            <span class="skill-tag">REST API</span>
+            <span class="skill-tag">GraphQL</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">MongoDB</span>
+          </div>
+        </div>
+
+        <!-- Devops & Tools -->
+        <div class="glass-card skills-category">
+          <h3><i data-lucide="terminal"></i> Tools & DevOps</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Docker & Containers</span>
+                <span class="skill-percentage" data-val="80%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Git & GitHub Actions</span>
+                <span class="skill-percentage" data-val="90%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Cloud Hosting (AWS/Vercel)</span>
+                <span class="skill-percentage" data-val="85%">0%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="skills-tags">
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">CI/CD</span>
+            <span class="skill-tag">Postman</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="reveal">
+      <h2 class="section-title">Riwayat Pengalaman</h2>
+      <div class="timeline-section">
+        <div class="timeline">
+          <!-- Exp 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h4 class="role-title">Lead Full-Stack Developer</h4>
+                  <span class="company-name">PT. Tech Global Inovasi</span>
+                </div>
+                <span class="timeline-duration">2023 - Sekarang</span>
+              </div>
+              <p class="timeline-desc">
+                Memimpin tim developer yang terdiri dari 6 anggota untuk merancang, membangun, dan memelihara aplikasi e-commerce berskala enterprise. Berhasil meningkatkan kecepatan pemuatan halaman sebesar 40% dan mengurangi biaya cloud server sebesar 25%.
+              </p>
+              <div class="timeline-techs">
+                <span class="timeline-tech">React / Next.js</span>
+                <span class="timeline-tech">Node.js</span>
+                <span class="timeline-tech">PostgreSQL</span>
+                <span class="timeline-tech">AWS</span>
+                <span class="timeline-tech">Docker</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exp 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h4 class="role-title">Senior Web Developer</h4>
+                  <span class="company-name">Global Solution Corp</span>
+                </div>
+                <span class="timeline-duration">2021 - 2023</span>
+              </div>
+              <p class="timeline-desc">
+                Merancang arsitektur backend untuk platform analitik data real-time menggunakan Laravel dan PostgreSQL. Mengintegrasikan API pihak ketiga dan mempercepat query database untuk menangani jutaan baris data harian klien korporat.
+              </p>
+              <div class="timeline-techs">
+                <span class="timeline-tech">Laravel</span>
+                <span class="timeline-tech">Vue.js</span>
+                <span class="timeline-tech">Redis</span>
+                <span class="timeline-tech">MySQL</span>
+                <span class="timeline-tech">GitLab CI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Exp 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h4 class="role-title">Junior Software Engineer</h4>
+                  <span class="company-name">Startup Karya Digital</span>
+                </div>
+                <span class="timeline-duration">2019 - 2021</span>
+              </div>
+              <p class="timeline-desc">
+                Membantu dalam pengembangan fitur baru pada modul CRM internal perusahaan. Melakukan bug fixing, penulisan dokumentasi teknis API, dan optimasi performa query database dasar.
+              </p>
+              <div class="timeline-techs">
+                <span class="timeline-tech">HTML5 / CSS3</span>
+                <span class="timeline-tech">JavaScript</span>
+                <span class="timeline-tech">PHP</span>
+                <span class="timeline-tech">MySQL</span>
+                <span class="timeline-tech">GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="reveal">
+      <h2 class="section-title">Riwayat Pendidikan</h2>
+      <div class="timeline-section">
+        <div class="timeline">
+          <!-- Edu 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h4 class="role-title">Sarjana Komputer (S.Kom.) - Teknik Informatika</h4>
+                  <span class="company-name">Universitas Indonesia</span>
+                </div>
+                <span class="timeline-duration">2015 - 2019</span>
+              </div>
+              <p class="timeline-desc">
+                Lulus dengan predikat Cum Laude (IPK 3.82/4.00). Aktif dalam laboratorium riset Machine Learning dan berpartisipasi dalam kompetisi pemrograman tingkat nasional.
+              </p>
+            </div>
+          </div>
+
+          <!-- Edu 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h4 class="role-title">Peminatan Rekayasa Perangkat Lunak</h4>
+                  <span class="company-name">SMK MUHAMADIYAH KAJEN</span>
+                </div>
+                <span class="timeline-duration">2012 - 2015</span>
+              </div>
+              <p class="timeline-desc">
+                Mengambil peminatan Ilmu Pengetahuan Alam (IPA) dan memenangkan peringkat ke-3 dalam olimpiade komputer tingkat kota.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+      <h2 class="section-title">Hubungi Saya</h2>
+      <div class="glass-card contact-container">
+        <div class="contact-info">
+          <div class="contact-header">
+            <h3>Mari Bicarakan <span>Proyek Anda</span></h3>
+            <p>Punya ide inovatif yang ingin diwujudkan atau butuh bantuan dalam tim pengembangan Anda? Silakan hubungi saya melalui form ini atau platform berikut.</p>
+          </div>
+
+          <div class="contact-methods">
+            <a href="mailto:muhammadraihan@example.com" class="contact-method-card">
+              <div class="contact-icon-box">
+                <i data-lucide="mail"></i>
+              </div>
+              <div class="contact-details-text">
+                <span>Kirim Email</span>
+                <p>muhammadraihan@example.com</p>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-method-card">
+              <div class="contact-icon-box">
+                <i data-lucide="linkedin"></i>
+              </div>
+              <div class="contact-details-text">
+                <span>LinkedIn</span>
+                <p>muhammad raihan Professional</p>
+              </div>
+            </a>
+
+            <a href="https://wa.me/6285866676659" target="_blank" rel="noopener noreferrer" class="contact-method-card">
+              <div class="contact-icon-box">
+                <i data-lucide="message-square"></i>
+              </div>
+              <div class="contact-details-text">
+                <span>WhatsApp</span>
+                <p>+62 858-6667-6659</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+              <i data-lucide="github"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" title="Twitter/X">
+              <i data-lucide="twitter"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="portfolio-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Nama Anda..." required>
+          </div>
+          <div class="form-group">
+            <label for="email">Alamat Email</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="nama@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Pesan Anda</label>
+            <textarea id="message" name="message" class="form-control" placeholder="Tuliskan pesan atau detail proyek Anda di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="justify-content: center; width: 100%;">
+            Kirim Pesan <i data-lucide="send"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">
+      <span>&lt;</span>Arya<span>.Dev/&gt;</span>
+    </div>
+    <p class="footer-text">
+      Dibuat dengan <i data-lucide="heart" style="width: 14px; height: 14px; fill: var(--accent-neon); color: var(--accent-neon);"></i> &copy; 2026 Arya Wijaya. Seluruh Hak Cipta Dilindungi.
+    </p>
+  </footer>
+
+  <script src="style.js"></script>
+</body>
+</html>
